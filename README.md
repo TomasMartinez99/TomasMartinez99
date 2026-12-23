@@ -3,7 +3,6 @@
 <p align="center">
   <a href="https://tomasmv.com/en/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TomasMartinez99/TomasMartinez99/main/assets/social-portfolio-dark.svg"><img alt="Portfolio" src="https://raw.githubusercontent.com/TomasMartinez99/TomasMartinez99/main/assets/social-portfolio-light.svg" height="46"></picture></a>
   <a href="https://www.linkedin.com/in/tomas-martinez1"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TomasMartinez99/TomasMartinez99/main/assets/social-linkedin-dark.svg"><img alt="LinkedIn" src="https://raw.githubusercontent.com/TomasMartinez99/TomasMartinez99/main/assets/social-linkedin-light.svg" height="46"></picture></a>
-  <a href="mailto:tomasmartinezv99@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TomasMartinez99/TomasMartinez99/main/assets/social-email-dark.svg"><img alt="Email" src="https://raw.githubusercontent.com/TomasMartinez99/TomasMartinez99/main/assets/social-email-light.svg" height="46"></picture></a>
 </p>
 
 I'm a backend developer based in Valencia, Spain, with 3+ years of experience building web applications and APIs from scratch, mostly with **Laravel, MySQL and Docker**.

@@ -79,7 +79,6 @@ const assets = {
   hero, stack,
   'social-portfolio': social(null, 'Portfolio'),
   'social-linkedin': social('linkedin', 'LinkedIn'),
-  'social-email': social('gmail', 'Email'),
   ...Object.fromEntries(Object.entries(projects).map(([id, p]) => [`project-${id}`, project(p)])),
 }
 
