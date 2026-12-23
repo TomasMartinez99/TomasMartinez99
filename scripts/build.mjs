@@ -43,7 +43,7 @@ function hero(t) {
     text(41, 200, 18, t.muted, 'APIs, business apps and automation') +
     text(41, 225, 18, t.muted, 'that run in production.') +
     Object.values(wires).map(d => `<path d="${d}" fill="none" stroke="${t.accent}" stroke-opacity=".55" stroke-width="1.5"/>`).join('') +
-    node(466, 128, 80, 'client') + node(586, 128, 90, 'Laravel') +
+    node(466, 128, 80, 'client') + node(586, 128, 90, 'backend') +
     node(722, 50, 82, 'MySQL') + node(722, 128, 82, 'n8n') + node(722, 206, 82, 'AI') +
     packet(wires.request, 0) + packet(wires.db, 1) + packet(wires.n8n, 1.5) + packet(wires.ai, 2))
 }
