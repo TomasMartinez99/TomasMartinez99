@@ -1,52 +1,44 @@
-# Hi, I'm Tomás Martinez 👋
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TomasMartinez99/TomasMartinez99/main/assets/hero-dark.svg"><img alt="Tomás Martinez, Backend Developer. APIs, business apps and automation that run in production." src="https://raw.githubusercontent.com/TomasMartinez99/TomasMartinez99/main/assets/hero-light.svg" width="100%"></picture>
 
-**Backend Developer** · PHP / Laravel · Node.js · REST APIs · Automation with n8n & AI
+<p align="center">
+  <a href="https://tomasmv.com/en/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TomasMartinez99/TomasMartinez99/main/assets/social-portfolio-dark.svg"><img alt="Portfolio" src="https://raw.githubusercontent.com/TomasMartinez99/TomasMartinez99/main/assets/social-portfolio-light.svg" height="46"></picture></a>
+  <a href="https://www.linkedin.com/in/tomas-martinez1"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TomasMartinez99/TomasMartinez99/main/assets/social-linkedin-dark.svg"><img alt="LinkedIn" src="https://raw.githubusercontent.com/TomasMartinez99/TomasMartinez99/main/assets/social-linkedin-light.svg" height="46"></picture></a>
+  <a href="mailto:tomasmartinezv99@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TomasMartinez99/TomasMartinez99/main/assets/social-email-dark.svg"><img alt="Email" src="https://raw.githubusercontent.com/TomasMartinez99/TomasMartinez99/main/assets/social-email-light.svg" height="46"></picture></a>
+</p>
 
-📍 Valencia, Spain
+I'm a backend developer based in Valencia, Spain, with 3+ years of experience building web applications and APIs from scratch, mostly with **Laravel, MySQL and Docker**.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-tomasmv.com-2E6DB4?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=101010)](https://tomasmv.com/en/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tomas_Martinez-0077B5?style=for-the-badge&labelColor=101010)](https://www.linkedin.com/in/tomas-martinez1)
-[![Email](https://img.shields.io/badge/Email-tomasmartinezv99@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=101010)](mailto:tomasmartinezv99@gmail.com)
+Today I build the backend of an **online gaming platform**, plus loyalty and promotions APIs with Node.js, Express, Prisma and PostgreSQL. Since 2022 I've also been freelancing, building custom business apps and automating processes with **n8n and AI**.
 
-I build web applications and APIs from scratch, from requirements analysis to production. I have 3+ years of experience, mostly with **Laravel, MySQL and Docker**.
+### Things I've built
 
-- 🎮 **Now:** backend for an online gaming platform (Laravel, MySQL), plus loyalty and promotions APIs (Node.js, Express, Prisma, PostgreSQL)
-- 🤖 **Automation & AI:** n8n workflows and LLM integrations running in production
-- 🧩 **Freelance since 2022:** custom business apps for companies in different industries
-- 🌱 **Learning:** software architecture, cloud and AI engineering
+Client and commercial products, so the code is private. [Ask me for a demo](https://tomasmv.com/en/contact/).
 
-## Featured projects
+<p>
+  <a href="https://tomasmv.com/en/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TomasMartinez99/TomasMartinez99/main/assets/project-keypedidos-dark.svg"><img alt="KeyPedidos: multi-tenant SaaS for wholesalers, with offline order taking. Laravel, Vue 3, Inertia.js, MySQL, PWA." src="https://raw.githubusercontent.com/TomasMartinez99/TomasMartinez99/main/assets/project-keypedidos-light.svg" width="100%"></picture></a>
+  <br>
+  <a href="https://tomasmv.com/en/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TomasMartinez99/TomasMartinez99/main/assets/project-turiarooms-dark.svg"><img alt="Turia Rooms: automation platform for a room-rental company. n8n, Docker, Airtable, WhatsApp API, OpenAI / Claude." src="https://raw.githubusercontent.com/TomasMartinez99/TomasMartinez99/main/assets/project-turiarooms-light.svg" width="100%"></picture></a>
+  <br>
+  <a href="https://tomasmv.com/en/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TomasMartinez99/TomasMartinez99/main/assets/project-keygas-dark.svg"><img alt="KeyGas: tracking of medical and industrial gas cylinders. Laravel, Livewire, MySQL, Tailwind." src="https://raw.githubusercontent.com/TomasMartinez99/TomasMartinez99/main/assets/project-keygas-light.svg" width="100%"></picture></a>
+  <br>
+  <a href="https://tomasmv.com/en/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TomasMartinez99/TomasMartinez99/main/assets/project-keypronto-dark.svg"><img alt="KeyPronto: subscription service management with automatic expiry notices. Laravel, Vue 3, Inertia.js, MySQL, Tailwind." src="https://raw.githubusercontent.com/TomasMartinez99/TomasMartinez99/main/assets/project-keypronto-light.svg" width="100%"></picture></a>
+</p>
 
-These are client and commercial products, so the code is private. You can see them in [my portfolio](https://tomasmv.com/en/portfolio/) or [ask me for a demo](https://tomasmv.com/en/contact/).
+### What I build with
 
-| Project | What it does | Stack |
-|---|---|---|
-| **KeyPedidos** | Multi-tenant SaaS for wholesalers. Sales reps take orders from their phone, even offline, and orders sync once they reconnect. | Laravel · Vue 3 · Inertia.js · MySQL · PWA |
-| **Turia Rooms** | Automation platform for a room-rental company: AI WhatsApp bot, digitally signed contracts, bank reconciliation and alerts. Self-hosted with Docker. | n8n · Docker · Airtable · WhatsApp API · OpenAI / Claude |
-| **KeyGas** | Tracks incoming and outgoing medical and industrial gas cylinders, including rentals, delivery notes and expiry dates. | Laravel · Livewire · MySQL · Tailwind |
-| **KeyPronto** | Manages subscription services: customers, plans, renewals and automatic expiry notices. | Laravel · Vue 3 · Inertia.js · MySQL · Tailwind |
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TomasMartinez99/TomasMartinez99/main/assets/stack-dark.svg"><img alt="Stack: PHP, Laravel, Node.js, Express, Python, MySQL, PostgreSQL, Prisma, Docker, Vue.js, Tailwind CSS, n8n, Claude and WordPress." src="https://raw.githubusercontent.com/TomasMartinez99/TomasMartinez99/main/assets/stack-light.svg" width="100%"></picture>
 
-## Tech stack
+<details open>
+<summary><b>My path so far</b></summary>
+<br>
 
-**Backend & databases**
+| When | Milestone |
+| --- | --- |
+| 2022 | Started freelancing, building custom business apps |
+| 2023 – 2024 | Full stack developer at Desaway: WordPress ecommerce and custom plugins |
+| 2025 | Improved and refactored a Laravel platform for a real estate company |
+| 2025 – today | Backend developer for an online gaming platform |
 
-<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,python,mysql,postgres,prisma" alt="PHP, Laravel, Node.js, Express, Python, MySQL, PostgreSQL, Prisma" />
+</details>
 
-**DevOps & tools**
-
-<img src="https://skillicons.dev/icons?i=docker,linux,nginx,git,github,bitbucket" alt="Docker, Linux, Nginx, Git, GitHub, Bitbucket" />
-
-**Frontend & CMS**
-
-<img src="https://skillicons.dev/icons?i=js,vue,tailwind,bootstrap,wordpress" alt="JavaScript, Vue, Tailwind CSS, Bootstrap, WordPress" />
-
-**Automation & AI**
-
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
-
-## Languages
-
-Spanish (native) · English (B2) · Italian (A2)
+<p align="center"><sub>🇪🇸 Spanish (native) · 🇬🇧 English (B2) · 🇮🇹 Italian (A2)</sub></p>
